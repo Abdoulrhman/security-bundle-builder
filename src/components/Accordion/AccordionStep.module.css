@@ -1,0 +1,130 @@
+.step {
+  padding-top: 0;
+}
+
+/* ── Open state ── */
+
+/* Frame 538: padding: 15px 0 0, gap: 5px */
+.openContainer {
+  background: var(--color-bg-panel);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 15px 0 0;
+}
+
+/* Frame 550: eyebrow row padding: 0 15px */
+.eyebrow {
+  margin: 0;
+  padding: 0 15px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Frame 25: padding: 20px 15px, gap: 15px, border-top: 0.5px solid #1F1F1F */
+.openBody {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px 15px;
+  border-top: 0.5px solid #1f1f1f;
+}
+
+/* Frame 552: header row — icon + title + "2 selected" */
+.openHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* ── Closed state ── */
+.closedWrapper {
+  border-top: 1px solid var(--color-border);
+  padding: 12px 0 4px;
+  background: white;
+}
+
+.closedHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* ── Shared ── */
+
+.icon {
+  font-size: 17px;
+  line-height: 1;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Frame 1419: title */
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  flex: 1;
+  color: var(--color-text);
+  letter-spacing: 0.6px;
+}
+
+/* Frame 1418: "2 selected" */
+.state {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--color-accent);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.chevron {
+  font-size: 11px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+/* Button dialog: Next button — fit-content centered, matches Figma exactly */
+.next {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 5px 24px;
+  height: 39px;
+  border-radius: 7px;
+  white-space: nowrap;
+  border: 1px solid var(--color-accent);
+  background: transparent;
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.next:hover {
+  background: var(--color-accent);
+  color: white;
+}

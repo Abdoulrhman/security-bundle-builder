@@ -1,0 +1,46 @@
+.line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.thumb {
+  width: 41px;
+  height: 41px;
+  border-radius: 5px;
+  object-fit: contain;
+  background: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.thumbPlan {
+  width: 20px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.name {
+  flex: 1;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.005em;
+  color: #0B0D10;
+  min-width: 0;
+}
+
+.variant {
+  color: #6F7882;
+}
+
+.spacer {
+  width: 72px;
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+}

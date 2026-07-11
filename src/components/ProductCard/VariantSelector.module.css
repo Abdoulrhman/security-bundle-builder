@@ -1,0 +1,47 @@
+/* Frame 600: chip row — gap: 6px, align-items: flex-end */
+.selector {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* Label paints (inactive): padding: 1px 5px, 26px tall, border: 0.5px solid #CCC, border-radius: 2px */
+.chip {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 1px 5px;
+  gap: 4px;
+  height: 26px;
+  background: #ffffff;
+  border: 0.5px solid #cccccc;
+  border-radius: 2px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  color: #1f1f1f;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Label paints (active/selected): border: 0.5px solid #0AA288, bg: rgba(29,240,187,0.04) */
+.chip[aria-pressed="true"] {
+  background: rgba(29, 240, 187, 0.04);
+  border-color: #0aa288;
+  color: #1f1f1f;
+  padding: 1px 3px;
+}
+
+/* Color swatch dot inside chip */
+.swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 0.5px solid rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+  display: inline-block;
+}

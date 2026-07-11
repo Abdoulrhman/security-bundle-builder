@@ -1,0 +1,141 @@
+/* Frame 543 / 544 / 545 / 546 / 547 */
+.card {
+  position: relative;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 11px;
+  gap: 19px;
+  overflow: visible;
+}
+
+.selected {
+  border-color: rgba(78, 47, 210, 0.7);
+}
+
+/* Save XX% badge */
+.badge {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  background: #4e2fd2;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 10px;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+/* Image area: 101×137 */
+.media {
+  width: 101px;
+  height: 137px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: #ffffff;
+  border-radius: 5px;
+}
+
+.media img {
+  width: 101px;
+  height: 137px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+/* Frame 547: body column, gap: 10px */
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+}
+
+/* Frame 545: name + desc block, gap: 8px */
+.nameBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Wyze Cam v4 — 16px SemiBold, letter-spacing: 0.6px */
+.name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.6px;
+  color: #1f1f1f;
+}
+
+/* description — 12px, line-height: 130%, letter-spacing: 0.6px */
+.desc {
+  margin: 0;
+  font-size: 12px;
+  color: rgba(31, 31, 31, 0.75);
+  line-height: 1.3;
+  letter-spacing: 0.6px;
+}
+
+.link {
+  font-weight: 600;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+/* Frame 546: stepper + price row, align-items: flex-end, gap: 10px */
+.footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.included {
+  font-size: 12px;
+  color: var(--color-text-faint);
+  font-style: italic;
+}
+
+/* Frame 577: price column, gap: 3px, align-items: flex-end */
+.price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+/* Standard desktop: 2-column grid, gap: 15px */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .card {
+    flex-direction: column;
+  }
+  .media {
+    width: 100%;
+    height: 110px;
+  }
+}

@@ -1,0 +1,354 @@
+/* Frame 1736 outer panel */
+.panel {
+  background: #EDF4FF;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 15px 0 0;
+  gap: 5px;
+  position: sticky;
+  top: 20px;
+  overflow: hidden;
+}
+
+.mainCol {
+  display: contents;
+}
+
+.sideCol {
+  display: contents;
+}
+
+@media (min-width: 1400px) {
+  .panel {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 0 48px;
+    align-items: start;
+  }
+
+  .mainCol {
+    display: block;
+  }
+
+  .sideCol {
+    display: block;
+    position: sticky;
+    top: 24px;
+  }
+}
+
+/* Frame 550 — eyebrow row */
+.eyebrowRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 0 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.eyebrow {
+  flex: 1;
+  margin: 0;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: #484848;
+}
+
+/* iPhone 13 & 14 body container */
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 20px 31px;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Frame 4491 heading section */
+.headingSection {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0;
+  gap: 5px;
+  width: 100%;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0.6px;
+  color: #1F1F1F;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 14px;
+  line-height: 130%;
+  letter-spacing: 0.6px;
+  color: rgba(31, 31, 31, 0.75);
+  width: 100%;
+}
+
+/* Frame 4489 line items container */
+.lineItems {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Category group (Frame 1420, 1423, etc.) */
+.category {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 15px 0 0;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  border-top: 1px solid #CED6DE;
+}
+
+.categoryLabel {
+  margin: 0;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #A8B2BD;
+}
+
+.lineList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+}
+
+/* Shipping row (Frame 1422) */
+.shippingRow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 15px 0 0;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  border-top: 1px solid #CED6DE;
+}
+
+.shippingInner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.shippingLeft {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.shippingIcon {
+  width: 41px;
+  height: 41px;
+  background: #FFFFFF;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.shippingName {
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.005em;
+  color: #0B0D10;
+}
+
+.shippingPrice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* Frame 1733 — guarantee + totals + actions */
+.bottomSection {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Frame 1420 — badge + pricing row */
+.guarantee {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 78px;
+}
+
+.guaranteeBadge {
+  flex-shrink: 0;
+  width: 78px;
+  height: 78px;
+}
+
+/* Frame 1727 */
+.guaranteePricing {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Frame 17 — financing pill */
+.financing {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px 8px;
+  background: #4E2FD2;
+  border-radius: 3px;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: -0.05em;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+/* Frame 1417 — compare + total prices */
+.totalsPrices {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.comparePrice {
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 0.0025em;
+  text-decoration: line-through;
+  color: #6F7882;
+}
+
+.totalValue {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.00125em;
+  color: #4E2FD2;
+  text-align: right;
+}
+
+/* Frame 4490 — savings + actions */
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 10px 0 0;
+  gap: 4px;
+  width: 100%;
+}
+
+.savings {
+  margin: 0;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: -0.056px;
+  color: #0AA288;
+  text-align: center;
+  width: 100%;
+}
+
+.checkoutBtn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 13px 16px;
+  gap: 8px;
+  width: 100%;
+  height: 48px;
+  background: #4E2FD2;
+  border-radius: 4px;
+  border: none;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 22px;
+  color: #FFFFFF;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background 0.15s;
+}
+
+.checkoutBtn:hover {
+  background: #3d22b0;
+}
+
+.checkoutConfirm {
+  margin: 0;
+  font-size: 12px;
+  color: #484848;
+  text-align: center;
+  line-height: 1.4;
+  width: 100%;
+}
+
+.saveLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 120%;
+  letter-spacing: -0.016px;
+  text-decoration: underline;
+  color: #484848;
+  text-align: center;
+  cursor: pointer;
+}
+
+.empty {
+  font-size: 13px;
+  color: rgba(31, 31, 31, 0.75);
+  padding: 12px 0;
+}
+
+@media (max-width: 900px) {
+  .panel {
+    position: static;
+  }
+}

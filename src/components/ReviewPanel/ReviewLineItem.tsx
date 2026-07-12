@@ -23,19 +23,16 @@ export function ReviewLineItem({ item }: Props) {
       />
       <div className={styles.name}>
         {product.name}
-        {variantLabel && <span className={styles.variant}> — {variantLabel}</span>}
+        {variantLabel && <span className={styles.variant}>{variantLabel}</span>}
       </div>
 
-      {product.hasControl ? (
-        <QuantityStepper
-          size="sm"
-          quantity={quantity}
-          onIncrement={() => incrementQuantity(product.id, variantId)}
-          onDecrement={() => decrementQuantity(product.id, variantId)}
-        />
-      ) : (
-        <span className={styles.spacer} />
-      )}
+      <QuantityStepper
+        size="sm"
+        quantity={quantity}
+        onIncrement={() => incrementQuantity(product.id, variantId)}
+        onDecrement={() => decrementQuantity(product.id, variantId)}
+        disabled={!product.hasControl}
+      />
 
       <div className={styles.price}>
         {lineCompareAtTotal !== undefined && lineCompareAtTotal !== lineTotal && (

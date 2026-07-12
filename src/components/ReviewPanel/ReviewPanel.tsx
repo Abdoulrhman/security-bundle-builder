@@ -6,7 +6,6 @@ import styles from "./ReviewPanel.module.css";
 import priceStyles from "../Price.module.css";
 import satisfactionSvg from "../../assets/icons/Satisfaction.svg";
 import iconDelivery from "../../assets/icons/icon-delivery.svg";
-import iconCamPlan from "../../assets/icons/icon-cam-plan.svg";
 
 const CATEGORY_LABELS: Record<string, string> = {
   cameras: "Cameras",
@@ -34,13 +33,11 @@ export function ReviewPanel() {
   return (
     <aside className={styles.panel}>
       <div className={styles.mainCol}>
-        {/* Frame 550 — eyebrow */}
         <div className={styles.eyebrowRow}>
           <p className={styles.eyebrow}>Review</p>
         </div>
 
         <div className={styles.body}>
-          {/* Frame 4491 — heading */}
           <div className={styles.headingSection}>
             <h2 className={styles.title}>Your security system</h2>
             <p className={styles.subtitle}>
@@ -49,7 +46,6 @@ export function ReviewPanel() {
             </p>
           </div>
 
-          {/* Frame 4489 — line items */}
           {lineItems.length === 0 ? (
             <p className={styles.empty}>
               Your system is empty. Add products to see them here.
@@ -69,7 +65,6 @@ export function ReviewPanel() {
             </div>
           )}
 
-          {/* Shipping row */}
           <div className={styles.shippingRow}>
             <div className={styles.shippingInner}>
               <div className={styles.shippingLeft}>
@@ -83,9 +78,7 @@ export function ReviewPanel() {
             </div>
           </div>
 
-          {/* Frame 1733 — guarantee + totals + actions */}
           <div className={styles.bottomSection}>
-            {/* Frame 1420 — badge + pricing */}
             <div className={styles.guarantee}>
               <img src={satisfactionSvg} alt="100% Wyze guarantee" className={styles.guaranteeBadge} />
               <div className={styles.guaranteePricing}>
@@ -99,7 +92,6 @@ export function ReviewPanel() {
               </div>
             </div>
 
-            {/* Frame 4490 — actions */}
             <div className={styles.actions}>
               {summary.savings > 0 && (
                 <p className={styles.savings}>

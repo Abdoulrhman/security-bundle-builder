@@ -31,7 +31,10 @@
 }
 
 .variant {
+  display: block;
   color: #6F7882;
+  font-size: 12px;
+  line-height: 14px;
 }
 
 .spacer {

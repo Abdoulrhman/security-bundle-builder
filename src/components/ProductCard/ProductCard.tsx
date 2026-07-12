@@ -28,7 +28,6 @@ export function ProductCard({ product }: Props) {
     ? product.variants!.some((v) => getQty(product.id, v.id) > 0)
     : quantity > 0;
 
-  // Cards always show unit price; line totals are in the review panel
   const displayPrice = product.price;
   const displayCompareAt = product.compareAtPrice;
 

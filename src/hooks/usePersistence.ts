@@ -26,6 +26,6 @@ export function clearSavedConfig() {
   try {
     localStorage.removeItem(STORAGE_KEY);
   } catch {
-    /* no-op */
+    return;
   }
 }

@@ -1,7 +1,7 @@
 import type { Product, QuantityMap } from "../types";
 
 export const SHIPPING_COMPARE_AT = 5.99;
-export const SHIPPING_PRICE = 0; // "Fast Shipping — FREE"
+export const SHIPPING_PRICE = 0;
 
 export function qtyKey(productId: string, variantId: string): string {
   return `${productId}:${variantId}`;
@@ -15,7 +15,6 @@ export function getQuantity(
   return quantities[qtyKey(productId, variantId)] ?? 0;
 }
 
-/** Total distinct products with at least one variant selected, for a given step. */
 export function countSelectedInStep(
   products: Product[],
   quantities: QuantityMap,
@@ -41,7 +40,6 @@ export interface LineItem {
   lineCompareAtTotal?: number;
 }
 
-/** Every variant (across every product) with quantity > 0, flattened for the review panel. */
 export function getLineItems(
   products: Product[],
   quantities: QuantityMap
@@ -54,9 +52,6 @@ export function getLineItems(
       const quantity = getQuantity(quantities, p.id, variantId);
       if (quantity <= 0) continue;
 
-      // Some products have bundle-style per-quantity pricing (e.g. buying 2
-      // together costs less than 2x the single-unit price). Fall back to
-      // plain unitPrice * quantity when no override exists for this qty.
       const lineTotal =
         p.priceAtQty?.[quantity] ?? +(p.price * quantity).toFixed(2);
       const lineCompareAtTotal = p.compareAtPriceAtQty?.[quantity]
@@ -98,9 +93,6 @@ export function calculateSummary(lineItems: LineItem[]): OrderSummary {
   const shipping = SHIPPING_PRICE;
   const shippingCompareAt = SHIPPING_COMPARE_AT;
 
-  // The big strikethrough total compares against the product subtotal only —
-  // shipping's own compare-at is shown on its own row, not folded into the
-  // headline "compare at" figure (matches the design's $238.81 vs $244.80).
   const total = +(subtotal + shipping).toFixed(2);
   const compareAtTotal = +compareAtSubtotal.toFixed(2);
   const savings = +(compareAtTotal - subtotal).toFixed(2);

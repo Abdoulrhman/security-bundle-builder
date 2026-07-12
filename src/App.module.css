@@ -1,23 +1,16 @@
 .shell {
   max-width: 1440px;
   margin: 0 auto;
-  padding: 24px 20px 64px;
+  padding: 24px 122px 64px;
   background: #fff;
   min-height: 100vh;
 }
 
-/* Standard desktop: builder left + review panel right */
 .grid {
   display: grid;
-  grid-template-columns: 1fr 340px;
-  gap: 20px;
+  grid-template-columns: 1fr 399px;
+  gap: 29px;
   align-items: start;
-}
-
-@media (min-width: 1400px) {
-  .shell {
-    padding: 32px 40px 64px;
-  }
 }
 
 @media (max-width: 900px) {

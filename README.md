@@ -1,5 +1,7 @@
 # Security System Bundle Builder
 
+**Live demo:** https://imaginative-bombolone-9a455f.netlify.app/
+
 A React + TypeScript rebuild of the Figma "Frontend Test" design: a 4-step
 accordion product builder with a live, synced review panel.
 
